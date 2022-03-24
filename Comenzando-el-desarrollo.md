@@ -2,7 +2,7 @@
 
 Tanto la aplicación web ejemplo que iremos desarrollando en clases como los proyectos que realizarán ustedes estarán basados en un _template_ utilizando [koa](http://koajs.com/). Esto es el equivalente a un generador de aplicaciones como `rails new` (para quienes estén familiarizados), que les proveerá de un set de paquetes que funcionen bien en conjunto y de una estructura de cómo y dónde escribir su código.
 
-En primer lugar, asegúrate de tener una versión de Node.js compatible con el template (10.x o 12.x). La versión LTS actual es la `12.18.3`. Si instalaste `nvm`, puedes ejecutar lo siguiente:
+En primer lugar, asegúrate de tener una versión de Node.js compatible con el template (10.x o 12.x). Si instalaste `nvm`, puedes ejecutar lo siguiente:
 
 ```sh
 nvm install 12.18.3
